@@ -2,4 +2,4 @@ Welcome to the Multilingual Press wiki! Here you'll find information that we con
 
 ***
 
-[Public-Functions](https://github.com/inpsyde/multilingual-press/wiki/Public-Functions)
+* [Public-Functions](https://github.com/inpsyde/multilingual-press/wiki/Public-Functions)
