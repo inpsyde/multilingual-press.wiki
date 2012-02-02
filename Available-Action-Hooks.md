@@ -11,7 +11,7 @@ Same as above, with lower priority
 Modules can hook in here to handle user data returned by their form fields
 
 `mlp_options_page_add_metabox`
-This hook registers a metabox on the Multilingual Press options page. Use `inpsyde_multilingualpress_settingspage::$class_object->options_page` for 'screen' parameter.
+This hook registers a metabox on the Multilingual Press options page. Use `Inpsyde_Multilingualpress_Settingspage::$class_object->options_page` for 'screen' parameter.
 
 `mlp_settings_save_fields`
 Handles the data of the options page form. Function parameter contains the form data
