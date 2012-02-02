@@ -1,5 +1,5 @@
-Wrapper of internal inpsyde_multilingualpress:get_available_languages
 ### Load the available languages
+Wrapper of internal inpsyde_multilingualpress:get_available_languages
 ***
 
 	/**
@@ -12,6 +12,10 @@ Wrapper of internal inpsyde_multilingualpress:get_available_languages
 	 */
 	mlp_get_available_languages()
 
+###  Load the available language titles 
+Wrapper of internal inpsyde_multilingualpress:: get_available_language_title
+*** 
+
 	/**
 	 * wrapper of internal inpsyde_multilingualpress:: get_available_language_title
 	 * load the available language titles  
@@ -22,6 +26,9 @@ Wrapper of internal inpsyde_multilingualpress:get_available_languages
 	 */
 	mlp_get_available_languages_titles()
 
+### Get the element ID in other blogs for the selected element 
+Wrapper of internal inpsyde_multilingualpress function to get the element ID in other blogs for the selected element 
+***
 	/**
 	 * wrapper of internal inpsyde_multilingualpress function to get the element ID in other blogs for the selected element  
 	 *
@@ -34,6 +41,9 @@ Wrapper of internal inpsyde_multilingualpress:get_available_languages
 	 */
 	mlp_get_linked_elements( $element_id, $type = '', $blog_id = 0 )
 
+### Get activated on all language blogs 
+Wrapper of internal inpsyde_multilingualpress function for custom plugins to get activated on all language blogs 
+***
 	/**
 	 * wrapper of internal inpsyde_multilingualpress function for custom plugins to get activated on all language blogs  
 	 *
@@ -48,6 +58,9 @@ Wrapper of internal inpsyde_multilingualpress:get_available_languages
 	 */
 	mlp_run_custom_plugin( $element_id, $type = '', $blog_id = 0, $hook, $param )
 
+### Get the url of the flag from a blogid
+Wrapper of internal inpsyde_multilingualpress function for function to get the url of the flag from a blogid
+***
 	/**
 	 * wrapper of internal inpsyde_multilingualpress function for function to get the url of the flag from a blogid  
 
