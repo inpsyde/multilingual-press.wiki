@@ -1,3 +1,6 @@
+Wrapper of internal inpsyde_multilingualpress:get_available_languages
+### Load the available languages
+***
 
 	/**
 	 * wrapper of internal inpsyde_multilingualpress:get_available_languages
