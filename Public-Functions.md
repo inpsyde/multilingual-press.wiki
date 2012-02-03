@@ -45,8 +45,8 @@ Return an Array with Blog_ID => Post_ID
 Example:
 
 	array
-	  2 => string '48' (length=2)
-	  5 => string '10' (length=2)
+	  2 => int 48 (length=2)
+	  5 => int 10 (length=2)
 
 ### Get activated on all language blogs 
 Wrapper of internal inpsyde_multilingualpress function for custom plugins to get activated on all language blogs 
