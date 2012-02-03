@@ -1,5 +1,5 @@
 ### Load the available languages
-Wrapper of internal inpsyde_multilingualpress:get_available_languages
+Wrapper of internal `inpsyde_multilingualpress:get_available_languages`
 ***
 
 	/**
@@ -40,6 +40,13 @@ Wrapper of internal inpsyde_multilingualpress function to get the element ID in 
 	 * @return  array linked elements
 	 */
 	mlp_get_linked_elements( $element_id, $type = '', $blog_id = 0 )
+
+Return an Array with Blog_ID => Post_ID
+Example:
+
+	array
+	  2 => string '48' (length=2)
+	  5 => string '10' (length=2)
 
 ### Get activated on all language blogs 
 Wrapper of internal inpsyde_multilingualpress function for custom plugins to get activated on all language blogs 
