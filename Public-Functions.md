@@ -79,3 +79,9 @@ Wrapper of internal inpsyde_multilingualpress function for function to get the u
 	 * @return  string url of the language image
 	 */
 	mlp_get_language_flag( $blog_id = 0 ) 
+
+***
+
+* [Public-Functions](https://github.com/inpsyde/multilingual-press/wiki/Public-Functions)
+* [Available Action Hooks](https://github.com/inpsyde/multilingual-press/wiki/Available-Action-Hooks)
+* [Available Filter Hooks](https://github.com/inpsyde/multilingual-press/wiki/Available-Filter-Hooks)
