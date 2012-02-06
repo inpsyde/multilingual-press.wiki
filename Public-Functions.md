@@ -1,4 +1,4 @@
-### Load the available languages
+** Load the available languages
 Wrapper of internal `inpsyde_multilingualpress:get_available_languages`
 ***
 
