@@ -1,16 +1,16 @@
 ## Load the available languages
 Wrapper of internal `inpsyde_multilingualpress:get_available_languages`
-
-	/**
-	 * wrapper of internal inpsyde_multilingualpress:get_available_languages
-	 * load the available languages  
-	 *
-	 * @access  public
-	 * @since   0.1
-	 * @return  array Available languages
-	 */
-	mlp_get_available_languages()
-
+```php
+/**
+ * wrapper of internal inpsyde_multilingualpress:get_available_languages
+ * load the available languages  
+ *
+ * @access  public
+ * @since   0.1
+ * @return  array Available languages
+ */
+mlp_get_available_languages()
+```
 ***
 ##  Load the available language titles 
 Wrapper of internal inpsyde_multilingualpress:: get_available_language_title 
