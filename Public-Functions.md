@@ -81,6 +81,7 @@ Wrapper of internal inpsyde_multilingualpress function for function to get the u
 	mlp_get_language_flag( $blog_id = 0 ) 
 
 ***
+### More documentation
 
 * [Public-Functions](https://github.com/inpsyde/multilingual-press/wiki/Public-Functions)
 * [Available Action Hooks](https://github.com/inpsyde/multilingual-press/wiki/Available-Action-Hooks)
