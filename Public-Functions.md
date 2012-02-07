@@ -12,6 +12,17 @@ Wrapper of Inpsyde_Multilingualpress_Helpers function for function to get the li
  */
  function mlp_show_linked_elements( $link_type = 'text', $echo = TRUE )
 ```
+**Example**
+
+Output of `mlp_show_linked_elements( 'flag' );`
+```html
+<div class="mlp_language_box">
+	<ul>
+		<li><a href="http://example.org/blog2?noredirect=en"><img title="en" alt="en" src="http://example.org/wp-content/plugins/multilingual-press/flags/us.gif"></a></li>
+		<li><a href="http://example.org/blog3?noredirect=de"><img title="de" alt="de" src="http://example.org/wp-content/plugins/multilingual-press/flags/de.gif"></a></li>
+	</ul>
+</div>
+```
 ## Load the available languages
 Wrapper of internal `inpsyde_multilingualpress:get_available_languages`
 ```php
