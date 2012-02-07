@@ -1,3 +1,17 @@
+## Display the link to other Languages
+Wrapper of Inpsyde_Multilingualpress_Helpers function for function to get the linked elements and display them as a list
+```php
+ /**
+ * wrapper of Inpsyde_Multilingualpress_Helpers function for function to get the linked elements and display them as a list
+ *
+ * @access  public
+ * @since   0.8
+ * @param   string $link_type available types: flag, text, text_flag
+ * @param       bool $echo to display the output or to return. default is display
+ * @return  string output of the bloglist
+ */
+ function mlp_show_linked_elements( $link_type = 'text', $echo = TRUE )
+```
 ## Load the available languages
 Wrapper of internal `inpsyde_multilingualpress:get_available_languages`
 ```php
