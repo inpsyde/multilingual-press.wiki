@@ -12,22 +12,22 @@ Wrapper of Inpsyde_Multilingualpress_Helpers function for function to get the li
 ```
 **Parameters**
 * link_text
-** Available values
-*** text - only show the name of the language (default)
-*** flag - display the flag of the language
-*** text_flag - display name of the language and the flag of the language
+    * Available values
+        * text - only show the name of the language (default)
+        * flag - display the flag of the language
+        * text_flag - display name of the language and the flag of the language
 * echo
-** Available values
-*** TRUE - Output the HTML (default)
-*** FALSE - Return the HTML
+    * Available values
+        * TRUE - Output the HTML (default)
+        * FALSE - Return the HTML
 * sort
-** Available values
-*** blogid - use the blogid to sort (default)
-*** name - use the language name to sort
+    * Available values
+        * blogid - use the blogid to sort (default)
+        * name - use the language name to sort
 * show_current_blog
-** Available values
-** TRUE - display the current language
-** FALSE - hide the current language (default)
+    * Available values
+        * TRUE - display the current language
+        * FALSE - hide the current language (default)
 
 **Example**
 
