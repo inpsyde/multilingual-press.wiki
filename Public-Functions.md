@@ -6,20 +6,37 @@ Wrapper of Inpsyde_Multilingualpress_Helpers function for function to get the li
  *
  * @access  public
  * @since   0.8
- * @param   string $link_type available types: flag, text, text_flag
- * @param       bool $echo to display the output or to return. default is display
- * @return  string output of the bloglist
+ * @param   mixed param array
  */
- function mlp_show_linked_elements( $link_type = 'text', $echo = TRUE )
+ function mlp_show_linked_elements( $args )
 ```
+**Parameters**
+* link_text
+** Available values
+*** text - only show the name of the language (default)
+*** flag - display the flag of the language
+*** text_flag - display name of the language and the flag of the language
+* echo
+** Available values
+*** TRUE - Output the HTML (default)
+*** FALSE - Return the HTML
+* sort
+** Available values
+*** blogid - use the blogid to sort (default)
+*** name - use the language name to sort
+* show_current_blog
+** Available values
+** TRUE - display the current language
+** FALSE - hide the current language (default)
+
 **Example**
 
-Output of `mlp_show_linked_elements( 'flag' );`
+Output of `mlp_show_linked_elements( array( 'link_text' => 'flag', 'show_current_blog' => TRUE ) );`
 ```html
 <div class="mlp_language_box">
 	<ul>
 		<li><a href="http://example.org/blog2?noredirect=en"><img title="en" alt="en" src="http://example.org/wp-content/plugins/multilingual-press/flags/us.gif"></a></li>
-		<li><a href="http://example.org/blog3?noredirect=de"><img title="de" alt="de" src="http://example.org/wp-content/plugins/multilingual-press/flags/de.gif"></a></li>
+		<li class="current"><a href="http://example.org/blog3?noredirect=de"><img title="de" alt="de" src="http://example.org/wp-content/plugins/multilingual-press/flags/de.gif" id="mlp_current_locale">de</a></li>
 	</ul>
 </div>
 ```
