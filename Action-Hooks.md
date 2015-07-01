@@ -106,7 +106,7 @@ Parameters:
 * `array` `$translator_init_args` Translator arguments.
   * `Inpsyde_Nonce_Validator` `$nonce` Nonce validator object.
   * `Mlp_Save_Post_Request_Validator` `$request_validator` Request validator object.
-  * `array` `$allowed_post_types` Allowed post types.
+  * `string[]` `$allowed_post_types` Allowed post types.
   * `Mlp_Translatable_Post_Data` `$basic_data` Basic post data object.
   * `Mlp_Translation_Metabox` `$instance` Meta box object.
 
