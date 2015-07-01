@@ -24,7 +24,7 @@ Runs after all save_post actions have been called for the remote blogs.
 
 Parameters:
 * `array` `$save_context` Context of the to-be-saved post.
-  * `int` `$soutce_blog` Source blog ID.
+  * `int` `$source_blog` Source blog ID.
   * `WP_Post` `$source_post` Source post object.
   * `string` `$real_post_type` Post type of the _real_ post (in case we are saving a revision).
   * `int` `$real_post_id` Post ID of the _real_ post (in case we are saving a revision).
