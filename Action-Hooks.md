@@ -79,7 +79,7 @@ Parameters:
 Runs after successful blog duplication.
 
 Parameters:
-* `array` `$context` Blog duplication context.
+* `int[]` `$context` Blog duplication context.
   * `int` `$source_blog_id` Source blog ID.
   * `int` `$new_blog_id` New blog ID.
 
