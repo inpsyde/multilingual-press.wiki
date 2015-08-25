@@ -7,3 +7,4 @@
 * [Get translation from MultilingualPress](https://gist.github.com/toscho/70f4c4a67b4eb40132f3)
 * [Create a navigation like: DE | EN | RU | Log in](https://gist.github.com/toscho/37d552725ab72b706e2b)
 * [`switch_to_blog()` and load textdomain](http://wordpress.stackexchange.com/questions/191507/switch-to-blog-load-textdomain)
+* [Auto-sync linked terms when a post is saved](https://gist.github.com/Biont/8684a055c945f07295fa)
