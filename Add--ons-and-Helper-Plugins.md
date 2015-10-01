@@ -2,6 +2,7 @@
 * [Sync post meta fields](https://gist.github.com/toscho/6393c79aacba0983a96a)
 * [Alternative title for admin bar site links](https://gist.github.com/bueltge/7abfbfc65f1f19a782cc)
 * [MultilingualPress Add on to filter non public sites.](https://gist.github.com/bueltge/109f6ef0df6bc4b7504b)
+* [MultilingualPress Add on as example to create a custom language switcher widget.](https://gist.github.com/bueltge/46766131a3674c12fa5c)
 
 ### Helper Plugins
 * [Debug request](https://gist.github.com/toscho/307ce75f87ee152dd6cb)
