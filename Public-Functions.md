@@ -127,5 +127,5 @@ Wrapper of internal inpsyde_multilingualpress function for function to get the u
 
 * [Home of Documentation Wiki](https://github.com/inpsyde/multilingual-press/wiki)
 * [Public-Functions](https://github.com/inpsyde/multilingual-press/wiki/Public-Functions)
-* [Available Action Hooks](https://github.com/inpsyde/multilingual-press/wiki/Available-Action-Hooks)
-* [Available Filter Hooks](https://github.com/inpsyde/multilingual-press/wiki/Available-Filter-Hooks)
+* [Available Action Hooks](https://github.com/inpsyde/multilingual-press/wiki/Action-Hooks)
+* [Available Filter Hooks](https://github.com/inpsyde/multilingual-press/wiki/Filter-Hooks)
