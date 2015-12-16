@@ -1,1 +1,0 @@
-[How to add icons to the language nav menu items](http://make.marketpress.com/multilingualpress/2014/10/how-to-add-icons-to-the-language-nav-menu-items/)
