@@ -5,6 +5,7 @@
 * [MultilingualPress Add-on that get a Dropdown Language Menu](https://gist.github.com/bueltge/0f9daf6a7f19f2890ed3)
 
 ### Helper Plugins
+* [MultilingualPress Yoast SEO Sync](https://github.com/inpsyde/MultilingualPress-Yoast-SEO-Sync), This is a simple add-on for the MultilingualPress plugin to synchronize the post metadata of the Yoast SEO plugin between translated posts.
 * [Debug request](https://gist.github.com/toscho/307ce75f87ee152dd6cb)
 * [Get translation from MultilingualPress](https://gist.github.com/toscho/70f4c4a67b4eb40132f3)
 * [Create a navigation like: DE | EN | RU | Log in](https://gist.github.com/toscho/37d552725ab72b706e2b)
