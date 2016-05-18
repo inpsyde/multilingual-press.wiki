@@ -6,7 +6,7 @@ Here you find information that we consider important to the functionality of the
 
 You might also find the following resources helpful:
 
- * [MultilingualPress's Developer Blog](http://make.marketpress.com/multilingualpress/)
- * [A basic plugin for MultilingualPress](http://make.marketpress.com/multilingualpress/2014/10/a-basic-plugin-for-multilingualpress/)
- * [The idea Multilingual WordPress with Multisite](https://marketpress.com/2013/multilingual-wordpress/)
- * [Setup: Multilingual Blogs & Projects with WordPress](https://marketpress.com/2015/multilingualpress-setup-multilingual-wordpress/)
+ * [MultilingualPress developer blog](http://make.multilingualpress.pro)
+ * [A basic plugin for MultilingualPress](http://make.multilingualpress.pro/2014/10/a-basic-plugin-for-multilingualpress/)
+ * [Multilingual WordPress with Multisite](http://marketpress.com/news/2013/multilingual-wordpress/)
+ * [MultilingualPress PRO Setup – Multilingual Blogs & Projects with WordPress](http://marketpress.com/news/2015/multilingualpress-setup-multilingual-wordpress/)
