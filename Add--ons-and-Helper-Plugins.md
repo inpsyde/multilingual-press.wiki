@@ -13,3 +13,4 @@
 * [Auto-sync linked terms when a post is saved](https://gist.github.com/Biont/8684a055c945f07295fa)
 * [Set WP locale to MLP's current language](https://gist.github.com/Biont/a42b228bf1f3d5f8c85e)
 * [Hide notice in MultilingualPress for PHP 5.2, 5.3](https://gist.github.com/nullbytes/8a4f3c6e5fbc8ab3987637590bbe0c95)
+* [Configure MultilingualPress to only redirect users on the front page](https://gist.github.com/tfrommen/29257e5aa001dde90fd569e2bc7d6296)
