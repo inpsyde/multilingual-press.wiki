@@ -15,3 +15,4 @@
 * [Hide notice in MultilingualPress for PHP 5.2, 5.3](https://gist.github.com/nullbytes/8a4f3c6e5fbc8ab3987637590bbe0c95)
 * [Configure MultilingualPress to only redirect users on the front page](https://gist.github.com/tfrommen/29257e5aa001dde90fd569e2bc7d6296)
 * [Adapt the redirect target URL fallback (which is the home page by default)](https://gist.github.com/tfrommen/782ae53e3869590fd4bfa562e58e75ff)
+* [Remove Dashboard Widget globaly](https://wordpress.org/support/topic/how-to-remove-the-dashboard-widget/#post-9854003)
